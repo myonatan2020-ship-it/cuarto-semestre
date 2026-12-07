@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -11,10 +12,11 @@ body {
 }
 
 .dashboard {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     width: 100%;
+    justify-content: space-between;
 }
 
 .card {
@@ -24,6 +26,10 @@ body {
     border-left: 5px solid;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     min-height: 150px;
+
+    /* FLEXBOX */
+    flex: 1 1 calc(25% - 20px);
+    min-width: 200px;
 }
 
 .card .icono {
@@ -69,13 +75,13 @@ body {
 /* Diseño adaptable */
 
 @media (max-width: 900px) {
-    .dashboard {
-        grid-template-columns: repeat(2, 1fr);
+    .card {
+        flex: 1 1 calc(50% - 20px);
     }
 }
 
 @media (max-width: 500px) {
-    .dashboard {
-        grid-template-columns: 1fr;
+    .card {
+        flex: 1 1 100%;
     }
 }

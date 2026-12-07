@@ -1,0 +1,11 @@
+create database escuela;
+
+use escuela;
+
+create table alumnos (
+id int auto_increment primary key,
+nombre  varchar (100) not null,
+apellido varchar (100)not null,
+email varchar (100) not null,
+edad int not null
+);

@@ -1,0 +1,18 @@
+.contenedor {
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: 200px 200px;
+    gap: 10px;
+    grid-template-areas:
+        "caja1 caja2 caja2 caja3"
+        "caja1 caja4 caja5 caja5";
+}
+
+.caja {
+    background: steelblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+    border-radius: 4px;
+}
